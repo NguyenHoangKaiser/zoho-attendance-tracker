@@ -1,0 +1,23 @@
+:root {
+  --paper: #fbf1c7;
+  --panel: #ebdbb2;
+  --ink: #3c3836;
+  --red: #9d0006;
+  --green: #79740e;
+  --yellow: #b57614;
+
+  --ink-2: var(--ink);
+  --ink-3: var(--ink);
+  --ink-faint: var(--ink);
+  --rule: color-mix(in srgb, var(--ink) 24%, var(--panel));
+  --rule-strong: color-mix(in srgb, var(--ink) 45%, var(--panel));
+  --stamp: var(--red);
+  --stamp-tint: color-mix(in srgb, var(--red) 12%, var(--panel));
+  --moss: var(--green);
+  --amber: var(--yellow);
+  --wash: color-mix(in srgb, var(--ink) 8%, var(--panel));
+  --font-ui:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-num:
+    ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
